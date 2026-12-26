@@ -1,1 +1,6 @@
-{"versionCode":9,"versionName":"8.0","apkUrl":"https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v9/ShiftBuddy-v9-signed.apk","releaseNotes":"ShiftBuddy v9: Public automatic and manual update checker."}
+{
+  "versionCode": 10,
+  "versionName": "9.0",
+  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v10/ShiftBuddy-v10-signed.apk",
+  "releaseNotes": "ShiftBuddy v10: Fixed Live Traffic Map, admin location dashboard, private message and announcement sounds, and announcement timestamps and editing."
+}

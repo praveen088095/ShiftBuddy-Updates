@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "11",
-  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v11/ShiftBuddy-v11-signed.apk",
-  "releaseNotes": "ShiftBuddy v11: Premium creator page, smoother Live Traffic Map gestures, improved location-sharing privacy controls, and admin announcement push notification integration."
+  "versionCode": 12,
+  "versionName": "12",
+  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v12/ShiftBuddy-v12-signed.apk",
+  "releaseNotes": "ShiftBuddy v12: Improved Google account profile details in Admin Dashboard, existing user profile backfill, first-launch welcome and notification permission onboarding, and improved location-sharing privacy controls. Existing features preserved."
 }

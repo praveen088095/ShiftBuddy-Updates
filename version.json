@@ -1,6 +1,1 @@
-{
-  "versionCode": 8,
-  "versionName": "7.0",
-  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v8/ShiftBuddy-v8-signed.apk",
-  "releaseNotes": "ShiftBuddy v8: Automatic and manual update checker."
-}
+{"versionCode":9,"versionName":"8.0","apkUrl":"https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v9/ShiftBuddy-v9-signed.apk","releaseNotes":"ShiftBuddy v9: Public automatic and manual update checker."}

@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "9.0",
-  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v10/ShiftBuddy-v10-signed.apk",
-  "releaseNotes": "ShiftBuddy v10: Fixed Live Traffic Map, admin location dashboard, private message and announcement sounds, and announcement timestamps and editing."
+  "versionCode": 11,
+  "versionName": "11",
+  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v11/ShiftBuddy-v11-signed.apk",
+  "releaseNotes": "ShiftBuddy v11: Premium creator page, smoother Live Traffic Map gestures, improved location-sharing privacy controls, and admin announcement push notification integration."
 }

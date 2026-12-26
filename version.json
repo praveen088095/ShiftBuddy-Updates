@@ -1,6 +1,6 @@
 {
   "versionCode": 18,
   "versionName": "18",
-  "apkUrl": "https://github.com/praveen088095/Shiftbuddy/releases/download/v18/ShiftBuddy-v18-signed.apk",
+  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v18/ShiftBuddy-v18-signed.apk",
   "releaseNotes": "More tab 1-10 numbering, Calendar tip cleanup, ShiftRingView helpers, OTP ready toast."
 }

@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "12",
-  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v12/ShiftBuddy-v12-signed.apk",
-  "releaseNotes": "ShiftBuddy v12: Improved Google account profile details in Admin Dashboard, existing user profile backfill, first-launch welcome and notification permission onboarding, and improved location-sharing privacy controls. Existing features preserved."
+  "versionCode": 13,
+  "versionName": "13",
+  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v13/ShiftBuddy-v13-signed.apk",
+  "releaseNotes": "ShiftBuddy v13: Fixed 15-minute reminder deferral by adding exact alarm permission and settings prompt, hardened UpdateChecker and ShiftAlarmReceiver, fixed MainActivity TTS memory leaks, and guarded ChatActivity duplicate listeners."
 }

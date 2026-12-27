@@ -2,5 +2,5 @@
   "versionCode": 12,
   "versionName": "12",
   "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v12/ShiftBuddy-v12-signed.apk",
-  "releaseNotes": "Rolled back to ShiftBuddy v12 while investigating ShiftRingView tap-to-cycle in v19."
+  "releaseNotes": "ShiftBuddy v12: Google account profile details, Google and Phone OTP login identification, existing user profile backfill, first-launch welcome and notification permission onboarding, improved location-sharing privacy, admin location details, and admin announcement push notifications. Existing features preserved."
 }

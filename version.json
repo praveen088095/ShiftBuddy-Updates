@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "19",
-  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v19/ShiftBuddy-v19-signed.apk",
-  "releaseNotes": "Tap-to-cycle ShiftRingView, What's New dialog, Handover Pulse, admin presence heartbeat, FCM chat suppression."
+  "versionCode": 12,
+  "versionName": "12",
+  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v12/ShiftBuddy-v12-signed.apk",
+  "releaseNotes": "Rolled back to ShiftBuddy v12 while investigating ShiftRingView tap-to-cycle in v19."
 }

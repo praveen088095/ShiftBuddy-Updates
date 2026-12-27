@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "18",
-  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v18/ShiftBuddy-v18-signed.apk",
-  "releaseNotes": "More tab 1-10 numbering, Calendar tip cleanup, ShiftRingView helpers, OTP ready toast."
+  "versionCode": 19,
+  "versionName": "19",
+  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v19/ShiftBuddy-v19-signed.apk",
+  "releaseNotes": "Tap-to-cycle ShiftRingView, What's New dialog, Handover Pulse, admin presence heartbeat, FCM chat suppression."
 }

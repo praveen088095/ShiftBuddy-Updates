@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "2.2",
-  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v2.2/ShiftBuddy-v2.2-signed.apk",
-  "releaseNotes": "What's New in ShiftBuddy v2.2:\n\n• Real YouTube video titles in the Theatre queue (oEmbed)\n• Picture-in-Picture (PiP) mode for Theatre watch parties\n• Cloud Backup & Restore for shifts and attendance history\n• Theme-synced Home Screen Widget"
+  "versionCode": 27,
+  "versionName": "2.5",
+  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v2.5/ShiftBuddy-v2.5-signed.apk",
+  "releaseNotes": "What's New in ShiftBuddy v2.5:\n\n• Renamed to RosterBuddy (removed AI Snap)\n• Quick Edit / Upload with shared team editing\n• Sync Mine: add only your shifts by name & month\n• Removed CALENDAR tab from bottom bar\n• Sound, vibration & notification on Clock In and Clock Out"
 }

@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "2.1",
-  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v2.1/ShiftBuddy-v2.1-signed.apk",
-  "releaseNotes": "What's New in ShiftBuddy v2.1:\n\n• Fixed cut-off labels in the left-side ☰ Menu\n• Cleaner Settings screen\n• Live Admin Dashboard: see who is Online Now, who came online today, their App Version & Login time"
+  "versionCode": 24,
+  "versionName": "2.2",
+  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v2.2/ShiftBuddy-v2.2-signed.apk",
+  "releaseNotes": "What's New in ShiftBuddy v2.2:\n\n• Real YouTube video titles in the Theatre queue (oEmbed)\n• Picture-in-Picture (PiP) mode for Theatre watch parties\n• Cloud Backup & Restore for shifts and attendance history\n• Theme-synced Home Screen Widget"
 }

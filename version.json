@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "12",
-  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v12/ShiftBuddy-v12-signed.apk",
-  "releaseNotes": "ShiftBuddy v12: Google account profile details, Google and Phone OTP login identification, existing user profile backfill, first-launch welcome and notification permission onboarding, improved location-sharing privacy, admin location details, and admin announcement push notifications. Existing features preserved."
+  "versionCode": 20,
+  "versionName": "20",
+  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v20/ShiftBuddy-v20-signed.apk",
+  "releaseNotes": "What's New in ShiftBuddy v20:\n\n• Theatre Mode Watch Party (up to 5 friends)\n• Live Voice Chat with Mic Indicator & Video Volume Control\n• Floating Emoji Reactions & Live Room Chat\n• Shared Video Queue (Auto-Play Next)\n• Private 4-Digit Code Rooms\n• Next-Level Home Dashboard & Fancy Settings"
 }

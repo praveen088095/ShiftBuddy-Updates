@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "2.6",
-  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v2.6/ShiftBuddy-v2.6-signed.apk",
-  "releaseNotes": "What's New in ShiftBuddy v2.6:\n\n• Background alerts with sound & vibration for Announcements, RosterBuddy & Theatre Mode\n• Redesigned Team Chat with bubbles, avatars, date pills, tap-to-reply & Quick Status\n• Upgraded Admin Announcements with categories, pinned alerts, action buttons & Got it\n• New monthly Shift History dashboard with stats, filters & Export menu"
+  "versionCode": 29,
+  "versionName": "2.7",
+  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v2.7/ShiftBuddy-v2.7-signed.apk",
+  "releaseNotes": "What's New in ShiftBuddy v2.7:\n\n• New Team Voice Huddle inside Group Chat — talk live with the team\n• Live participant count & dynamic seats using each teammate's display name\n• Tap any seat to mute locally on your phone, or hold to mute for everyone\n• Clear You / Muted badges & voice stays active when switching to Team Roster"
 }

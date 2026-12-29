@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "2.7",
-  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v2.7/ShiftBuddy-v2.7-signed.apk",
-  "releaseNotes": "What's New in ShiftBuddy v2.7:\n\n• New Team Voice Huddle inside Group Chat — talk live with the team\n• Live participant count & dynamic seats using each teammate's display name\n• Tap any seat to mute locally on your phone, or hold to mute for everyone\n• Clear You / Muted badges & voice stays active when switching to Team Roster"
+  "versionCode": 30,
+  "versionName": "2.8",
+  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v2.8/ShiftBuddy-v2.8-signed.apk",
+  "releaseNotes": "What's New in ShiftBuddy v2.8:\n\n• In-app screen sharing inside Team Voice Huddle\n• Privacy Shield button — pause screen sharing anytime with a clean Shield overlay instead of a frozen frame\n• Data Saver (540p, 10 fps) & HD Sharp (720p, 15 fps) modes, phone audio off by default\n• Fullscreen viewer with landscape rotation support\n• Live • Share / • Shield badges on teammate seats"
 }

@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "3.0",
-  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v3.0/ShiftBuddy-v3.0-signed.apk",
-  "releaseNotes": "ShiftBuddy v3.0:\n\n\u2022 Brand-new Graphical Home Screen with Dynamic Shift-Sky Hero & 4-node shift milestone track\n\u2022 Arc Reactor Orbital Shift Gauge (tap center to cycle Remaining, Elapsed, % Done & Clock-Out time)\n\u2022 Slide-to-Clock-In / Slide-to-Clock-Out neon bar with haptic lock-in\n\u2022 Who's On Today live crew strip synced with RosterBuddy\n\u2022 Interactive 2x2 Bento Deck, Live Theatre Radar, Neon Mood Orb & Floating Glass Bottom Dock"
+  "versionCode": 33,
+  "versionName": "3.1",
+  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v3.1/ShiftBuddy-v3.1-signed.apk",
+  "releaseNotes": "ShiftBuddy v3.1:\n\n\u2022 Redesigned Midnight-Glass Graphical Settings matching Home\n\u2022 Fixed duplicate 'Tomorrow:' shift preview label on Home\n\u2022 Admin Command Center: One-tap Kick All Huddle & Kick All Theatre\n\u2022 Live Admin User Directory with per-user Kick (instant notification cutoff & forced re-login)\n\u2022 Auto-disconnect from Voice Huddle if cleared by Admin"
 }

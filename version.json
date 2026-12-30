@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "3.1",
-  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v3.1/ShiftBuddy-v3.1-signed.apk",
-  "releaseNotes": "ShiftBuddy v3.1:\n\n\u2022 Redesigned Midnight-Glass Graphical Settings matching Home\n\u2022 Fixed duplicate 'Tomorrow:' shift preview label on Home\n\u2022 Admin Command Center: One-tap Kick All Huddle & Kick All Theatre\n\u2022 Live Admin User Directory with per-user Kick (instant notification cutoff & forced re-login)\n\u2022 Auto-disconnect from Voice Huddle if cleared by Admin"
+  "versionCode": 34,
+  "versionName": "3.2",
+  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v3.2/ShiftBuddy-v3.2-signed.apk",
+  "releaseNotes": "ShiftBuddy v3.2:\n\n\u2022 Dual-Pin Auto Clock-In / Out Geofence (separate In Pin & Out Pin with 9h duration gate & fresh GPS)\n\u2022 Live Overtime tracking (+HH:MM:SS OT) on Home & header once shift duration completes\n\u2022 In-app Saved Traffic Corridor (locked post-shift route view with distance badge, no external Maps jump)\n\u2022 Task Broadcaster with 4-digit IDs (#0001+), hourly pending alerts & any-user discard\n\u2022 Live RosterBuddy sync in Task Broadcaster (Today/Tomorrow/Pick Date & blank-shift warning)"
 }

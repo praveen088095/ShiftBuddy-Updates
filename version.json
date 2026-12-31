@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "3.3",
-  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v3.3/ShiftBuddy-v3.3-signed.apk",
-  "releaseNotes": "ShiftBuddy v3.3:\n\n\u2022 Glassmorphism Theatre UI with frosted controls & emerald Mic ON glow\n\u2022 Agora two-way Theatre voice (works cleanly on 5G & Wi-Fi)\n\u2022 Daily 9:30 PM Tomorrow\u2019s Shift Briefing with Settings toggle & Preview",
-  "changelog": "Glassy Theatre UI, Agora 5G/Wi-Fi voice, and 9:30 PM Tomorrow Shift Briefing"
+  "versionCode": 36,
+  "versionName": "3.4",
+  "apkUrl": "https://github.com/praveen088095/Shiftbuddy/releases/download/v3.4/ShiftBuddy-v3.4-signed.apk",
+  "releaseNotes": "Added Shiftbuddy adfree music player, Indian network streaming fix, and updated creator details.",
+  "changelog": "Added Shiftbuddy adfree music player, Indian network streaming fix, and updated creator details."
 }

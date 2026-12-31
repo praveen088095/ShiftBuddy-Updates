@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "3.5",
-  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v3.5/ShiftBuddy-v3.5-signed.apk",
-  "releaseNotes": "Added Shiftbuddy adfree music player, Indian network streaming fix, and updated creator details.",
-  "changelog": "Added Shiftbuddy adfree music player, Indian network streaming fix, and updated creator details."
+  "versionCode": 38,
+  "versionName": "3.6",
+  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v3.6/ShiftBuddy-v3.6-signed.apk",
+  "releaseNotes": "v3.6: Neon 1-1 Music Lobby (320kbps Hi-Fi, 3D Bass & Surround, Shared Queue, Auto-Clear Chat, On-Demand Mic) + Auto-Version QR Code",
+  "changelog": "v3.6: Neon 1-1 Music Lobby (320kbps Hi-Fi, 3D Bass & Surround, Shared Queue, Auto-Clear Chat, On-Demand Mic) + Auto-Version QR Code"
 }

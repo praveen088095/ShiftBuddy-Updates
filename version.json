@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "3.7.2",
-  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/v3.7.2/ShiftBuddy-v3.7.2-signed.apk",
+  "versionCode": 46,
+  "versionName": "B1",
+  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/B1/ShiftBuddy-B1-signed.apk",
   "releaseNotes": "v3.6.1: 320kbps Hi-Fi Audio, 3D Bass & Surround Engine, On-Demand Mic for Dolby Atmos, Shared Queue & Auto-Clear Chat",
-  "changelog": "Meeting AI audio mode with Speaker 1/2/3 detection, Clear, Edit & History."
+  "changelog": "Instant Gemini Live AI captions, pause-safe transcript, 3-tab Meeting AI, and smaller APK size."
 }

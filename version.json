@@ -1,7 +1,7 @@
 {
-  "versionCode": 60,
-  "versionName": "B3.12",
-  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/B3.12/ShiftBuddy-B3.12-signed.apk",
-  "releaseNotes": "B3.12: Latest 2026\u20132027 Music New Releases, One-Tap Send to Music Lobby, Sleep Timer (15/30/45/60 min), and App-Wide Keep Screen On.",
-  "changelog": "B3.12: Latest 2026\u20132027 Music New Releases, One-Tap Send to Music Lobby, Sleep Timer (15/30/45/60 min), and App-Wide Keep Screen On."
+  "versionCode": 62,
+  "versionName": "B3.14",
+  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/B3.14/ShiftBuddy-B3.14-signed.apk",
+  "releaseNotes": "B3.14: Graphical Swipe-to-Logout UI, new Dark-Glass Edit Display Name modal, and Admin-managed feature permissions.",
+  "changelog": "B3.14: Graphical Swipe-to-Logout UI, new Dark-Glass Edit Display Name modal, and Admin-managed feature permissions."
 }

@@ -1,7 +1,7 @@
 {
-  "versionCode": 64,
-  "versionName": "B3.16",
-  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/B3.16/ShiftBuddy-B3.16-signed.apk",
-  "releaseNotes": "B3.16: Dark-Glass Home Screen Widget with live OT & one-tap Clock In/Out, Android 16 Live Shift Progress Notification, and full Dark-Glass popup makeover.",
-  "changelog": "B3.16: Dark-Glass Home Screen Widget with live OT & one-tap Clock In/Out, Android 16 Live Shift Progress Notification, and full Dark-Glass popup makeover."
+  "versionCode": 65,
+  "versionName": "B3.17",
+  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/B3.17/ShiftBuddy-B3.17-signed.apk",
+  "releaseNotes": "B3.17: Embedded MotoLink Offline Intercom (Wi-Fi Direct + BLE mesh, zero internet, host music sharing with auto-ducking) in the More menu with Admin permission controls.",
+  "changelog": "B3.17: Embedded MotoLink Offline Intercom (Wi-Fi Direct + BLE mesh, zero internet, host music sharing with auto-ducking) in the More menu with Admin permission controls."
 }

@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "B1",
-  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/B1/ShiftBuddy-B1-signed.apk",
-  "releaseNotes": "B1: Instant Gemini Live AI captions, pause-safe transcript, 3-tab Meeting AI (For Me, Summary & Plan, Transcript), and smaller APK size.",
-  "changelog": "Instant Gemini Live AI captions, pause-safe transcript, 3-tab Meeting AI, and smaller APK size."
+  "versionCode": 57,
+  "versionName": "B3.9",
+  "apkUrl": "https://github.com/praveen088095/ShiftBuddy-Updates/releases/download/B3.9/ShiftBuddy-B3.9-signed.apk",
+  "releaseNotes": "B3.9: Graphical Obsidian Login (Google, GitHub & WhatsApp/SMS OTP) + BuddyCript Pro (Open Desk Card, Biometric Vault, Live AR Torch/Freeze/Zoom, Vault Backup & Print Themes).",
+  "changelog": "B3.9: Graphical Obsidian Login (Google, GitHub & WhatsApp/SMS OTP) + BuddyCript Pro (Open Desk Card, Biometric Vault, Live AR Torch/Freeze/Zoom, Vault Backup & Print Themes)."
 }
